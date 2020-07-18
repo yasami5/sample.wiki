@@ -7,7 +7,7 @@
   3.2. vscodeからフォルダを開く ([File]タブ->[Open Folder])  
   3.3. コマンドパレットから「Remote-Containers: Add Development ...」を選択 (F1キーを押すか画面左下の緑部分)  
   3.4. 開発対象を選択（今回は「Python 3」）  
-       「.devcontainer」フォルダとが生成される  
+       「.devcontainer」フォルダが生成される  
   3.5. コンテナを作成するためにワークスペースを開きなおす（右下に通知が出るので「Reopen ...」を選択）  
        コンテナの作成が始まるので、暫く待つ  
   3.6. ターミナルを開く（[Terminal]タブ->[New Terminal]）  
