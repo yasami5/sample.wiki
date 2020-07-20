@@ -12,7 +12,7 @@ VSCodeを日本語にする
 (これはどちらでもよい)  
 
 ## 1. GitHubでリモートリポジトリを作成する
-今回は「git_test」というリポジトリ
+今回は「git_test」というリポジトリ  
 この時、「Initialize this repository with a README」にチェックは付けない  
 作成したリポジトリのURLをコピーしておく
 ## 2. VSCodeでローカルリポジトリを作成する
