@@ -1,3 +1,6 @@
+作業効率を上げるVSCodeの拡張機能を7つ紹介します。\\
+aaa
+
 ## 1. Japanese Language Pack for Visual Studio Code
 ## 2. vscode-icons
 ## 3. GitLens
