@@ -29,7 +29,7 @@ httpd               latest              ...
 #   -t     : 標準出力
 #   -d     : コンテナの実行をバックグラウンドで行う
 #   -p     : ホストとコンテナのポートを対応付ける
-$ docker run --name web -itdp 8080:80 httpd
+$ docker run -it --name web -dp 8080:80 httpd
 
 # 実行中のコンテナを確認
 $ docker ps
