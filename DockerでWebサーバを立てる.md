@@ -29,7 +29,7 @@ httpd               latest              ...
 #   -t     : 標準出力
 #   -d     : コンテナの実行をバックグラウンドで行う
 #   -p     : ホストとコンテナのポートを対応付ける
-$ docker run --name web -itdp 8000:80 httpd
+$ docker run --name web -itdp 8080:80 httpd
 
 # 実行中のコンテナを確認
 $ docker ps
@@ -38,7 +38,7 @@ CONTAINER ID        IMAGE               COMMAND
 ```
 
 ### 3. Webサイト表示確認
-ブラウザから`localhost:8000`を開く  
+ブラウザから`localhost:8080`を開く  
 It works!  
 と表示されればOK
 
