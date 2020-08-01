@@ -3,6 +3,7 @@ Dockerコンテナを利用してWebサーバを立ち上げWebサイトをブ�
 ### 前提
 - dockerインストール済み
 - vscodeインストール済み
+- vscodeに拡張機能Remote Developmentインストール済み
 
 ---
 
