@@ -36,3 +36,5 @@ print("hello")
 resolve = dvr_script.scriptapp("Resolve")
 ```
 を行って初めの`resolve`オブジェクトを取得しているものが多いが、デフォルトで`resolve`オブジェクトは用意されており、宣言する必要はないっぽい
+
+無料版でヘッドレスモードでの実行ができるか確かめる
